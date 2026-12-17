@@ -8,8 +8,9 @@ You owned **L3CtlClone** from **RTL to GDS**. Use **only** dumped facts in inter
 
 | Item | Value |
 |---|---|
+| Product | **AMD Zen 2 core** (PD; also **LSU** and **L2** — see [ZEN2_PD.md](ZEN2_PD.md)) |
 | Block | **L3CtlClone** |
-| Node | **N7** (7 nm FinFET) |
+| Node | **N7** (7 nm FinFET) — matches public Zen 2 CCD node |
 | Meaning (say this, don’t invent more) | **L3 control, cloned instance** — control/pipeline around L3, a **replicated** PD block, not “the whole SRAM cache” unless you later say it included arrays |
 | Operating corners | **ttop**, **ttop9v**, **tt1p2v** |
 
@@ -31,7 +32,7 @@ This block is **N7**, not the BK **N3E** LAC core. Two projects/nodes if both ap
 
 ## 90-second opener (current facts only)
 
-> I owned **L3CtlClone** from **RTL to GDS** in **N7**. It is the **L3 control clone** — a replicated control block in the L3 hierarchy. I implemented it at three **TT** operating corners: **ttop**, **ttop9v** (TT **0.9 V**), and **tt1p2v** (TT **1.2 V**). At 7 nm that means **one netlist across a 0.9 V logic-like point and a 1.2 V high rail**, plus nominal ttop: delay, hold, and IR all move with voltage. Clone means **floorplan, pins, and timing budget must be repeatable**. These were the **block operating corners**, not a full SS/FF foundry deck. This is **N7**, not the N3E 3.4 GHz core.
+> I was PD on the **AMD Zen 2** core in **N7**. On L3 I owned **L3CtlClone** from **RTL to GDS** — a **cloned L3 control** partition. Corners: **ttop**, **ttop9v** (TT **0.9 V**), **tt1p2v** (TT **1.2 V**). Clone means **repeatable pins, PG, and budget**. I also handled **LSU** and **L2** on the same core (see Zen 2 kit). This is **not** the N3E 3.4 GHz BK sheet.
 
 Add frequency, area, arrays, ttop voltage, and challenges when dumped.
 
