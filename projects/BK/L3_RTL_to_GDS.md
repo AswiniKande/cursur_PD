@@ -35,6 +35,8 @@ This block is **N7**, not the BK **N3E** LAC core. Two projects/nodes if both ap
 
 Add frequency, area, arrays, ttop voltage, and challenges when dumped.
 
+**N5 retarget (study):** voltage and corner names are mapped in [N5_voltage_corner_map.md](N5_voltage_corner_map.md). Default: `ttop` → **0.75 V TT**, `ttop9v` → **`ttop8v` 0.80 V TT**, `tt1p2v` stays **1.20 V** if IO, else **0.90–1.00 V** core OD.
+
 ---
 
 # Project BK — L3 cache PD (RTL → GDS)
