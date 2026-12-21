@@ -15,6 +15,8 @@
 
 ---
 
+LSU deep-dive: [LSU_SUMMARY.md](LSU_SUMMARY.md).
+
 ## 90-second opener
 
 > I was a **physical design engineer on the AMD Zen 2 core** in **N7**. I owned **three memory-side partitions: LSU, L2, and L3**. LSU is a **core-cycle** block — address generation, load/store queues, D-cache ports — so PD is **period, pin access, and hold** on short bypasses. **L2** is the **private per-core** cache: macros plus wrapper, fill/evict to L1 and L3. **L3** I took through **RTL to GDS** on **L3CtlClone**, a **cloned L3 control** partition: same abstract, pins, and budget on every copy, timed at **ttop, ttop9v (0.9 V TT), tt1p2v (1.2 V TT)**. The story is **one CPU memory hierarchy**, not three unrelated macros: LSU timing meets **L1/L2 ports**; L2 spine meets **L3**; L3 clone must **repeat at CCX**.
