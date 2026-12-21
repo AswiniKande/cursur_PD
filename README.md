@@ -2,6 +2,7 @@
 
 Physical-design interview prep.
 
+- [L3CtlClone dream project](projects/BK/L3CTLCLONE_DREAM.md) — lead-with pitch, RTL→GDS, Zen 2 N7
 - [Zen 2 PD](projects/BK/ZEN2_PD.md) — AMD Zen 2 core: LSU, L2, L3 (L3CtlClone)
 - [LSU summary](projects/BK/LSU_SUMMARY.md) — load-store unit for PD interviews
 - [L3CtlClone, RTL → GDS](projects/BK/L3_RTL_to_GDS.md) — N7 L3 control clone; ttop / ttop9v / tt1p2v

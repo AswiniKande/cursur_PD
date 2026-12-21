@@ -1,5 +1,7 @@
 # L3CtlClone — RTL → GDS interview kit
 
+**Dream project.** Lead interviews with this block. Pitch: [L3CTLCLONE_DREAM.md](L3CTLCLONE_DREAM.md).
+
 You owned **L3CtlClone** from **RTL to GDS**. Use **only** dumped facts in interviews.
 
 **Do not mix** the BK LAC core sheet (N3E, 3.4 GHz, 2.65 mm², 0.945 V SS) into L3CtlClone unless you state it is the same chip/node.
@@ -32,7 +34,7 @@ This block is **N7**, not the BK **N3E** LAC core. Two projects/nodes if both ap
 
 ## 90-second opener (current facts only)
 
-> I was PD on the **AMD Zen 2** core in **N7**. On L3 I owned **L3CtlClone** from **RTL to GDS** — a **cloned L3 control** partition. Corners: **ttop**, **ttop9v** (TT **0.9 V**), **tt1p2v** (TT **1.2 V**). Clone means **repeatable pins, PG, and budget**. I also handled **LSU** and **L2** on the same core (see Zen 2 kit). This is **not** the N3E 3.4 GHz BK sheet.
+> My dream project is **L3CtlClone** on **AMD Zen 2** in **N7**. I owned it **RTL to GDS**: a **cloned L3 control** partition, identical pins/PG/budget on every CCX copy. Corners **ttop**, **ttop9v (0.9 V TT)**, **tt1p2v (1.2 V TT)**. I also did **LSU** and **L2** on the same core. This is **not** the N3E 3.4 GHz BK sheet.
 
 Add frequency, area, arrays, ttop voltage, and challenges when dumped.
 
